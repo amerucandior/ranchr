@@ -30,19 +30,6 @@ spring:
           starttls:
             enable: true
 
-  # Redis Configuration
-  data:
-    redis:
-      host: ${SPRING_DATA_REDIS_HOST:localhost}
-      port: ${SPRING_DATA_REDIS_PORT:6379}
-
-  # RabbitMQ Configuration
-  rabbitmq:
-    host: ${SPRING_RABBITMQ_HOST:localhost}
-    port: ${SPRING_RABBITMQ_PORT:5672}
-    username: ${SPRING_RABBITMQ_USERNAME:myuser}
-    password: ${SPRING_RABBITMQ_PASSWORD:secret}
-
 # Security & JWT Configuration
 security:
   jwt:
@@ -76,8 +63,6 @@ management:
         enabled: true
   health:
     mail:
-      enabled: false
-    ldap:
       enabled: false
 
 info:

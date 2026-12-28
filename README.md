@@ -6,7 +6,7 @@ Full-stack livestock marketplace and veterinary dispatch platform pairing a Java
 
 - **Backend** (`src/main/java/com/ranchr`): Java 25, Spring Boot 4.1.0, Spring Modulith 2.1.0, Spring Security, JPA, WebSocket (STOMP/SockJS), OpenAPI (`springdoc-openapi 3.2.0`).
 - **Frontend** (`frontend/`): Angular 22.2.0 standalone app, RxJS, `@stomp/stompjs`, `sockjs-client`, Vitest 5.
-- **Infrastructure** (`compose.yaml`): PostgreSQL 16, RabbitMQ 3, Redis, and a non-root Eclipse Temurin 25 JRE container (`Dockerfile`).
+- **Infrastructure** (`compose.yaml`): PostgreSQL 16 (plus optional Redis/RabbitMQ services left in Compose) and a non-root Eclipse Temurin 25 JRE container (`Dockerfile`).
 
 ### Backend Modules & Route Prefixes
 - `authentication`: registration, login, OTP, and JWT rotation (`/auth`, STOMP endpoint `/ws`).
